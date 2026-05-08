@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projeto Agrinho - Acessibilidade Escolar</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f6f9;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(90deg,#0b4f6c,#01baef);
+      color:white;
+      padding:40px 20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:40px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:18px;
+    }
+
+    section{
+      padding:40px 10%;
+    }
+
+    h2{
+      color:#0b4f6c;
+      margin-bottom:20px;
+      font-size:30px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      margin-bottom:25px;
+      border-radius:15px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    ul{
+      margin-left:20px;
+    }
+
+    .galeria{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      margin-top:30px;
+    }
+
+    .galeria img{
+      width:100%;
+      border-radius:15px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+      transition:0.3s;
+    }
+
+    .galeria img:hover{
+      transform:scale(1.03);
+    }
+
+    footer{
+      background:#0b4f6c;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    .destaque{
+      color:#01baef;
+      font-weight:bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Projeto de Acessibilidade Escolar</h1>
+    <p>Arquitetura, Urbanismo e Tecnologia para Inclusão</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>Introdução</h2>
+
+      <p>
+        O projeto tem como objetivo melhorar a 
+        <span class="destaque">acessibilidade</span> 
+        no ambiente escolar e fora dele, trazendo soluções físicas e tecnológicas
+        para garantir mais segurança, inclusão e mobilidade para todos.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Acessibilidade Fora do Ambiente Escolar</h2>
+
+      <ul>
+        <li>Buracos nas calçadas</li>
+        <li>Pouca sinalização para deficientes visuais</li>
+        <li>Falta de infraestrutura</li>
+        <li>Preconceito e exclusão</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Acessibilidade no Ambiente Escolar</h2>
+
+      <p>Áreas com mais problemas:</p>
+
+      <ul>
+        <li>Quadra – 22,3%</li>
+        <li>Banheiro – 19,4%</li>
+        <li>Rampas – 17,5%</li>
+        <li>Salas de aula – 15%</li>
+      </ul>
+
+      <br>
+
+      <p>
+        Também foram observadas poucas ações de conscientização e inclusão dentro da escola.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Problemas Encontrados no Cavanis</h2>
+
+      <ul>
+        <li>Escada do meio desregulada</li>
+        <li>Piso escorregadio no andar superior</li>
+        <li>Quadra sem rampa de acesso</li>
+        <li>Banheiro não adaptado para cadeirantes</li>
+        <li>Muitas escadas e poucas rampas</li>
+        <li>Saída superior fechada</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Soluções Propostas</h2>
+
+      <ul>
+        <li>Pintar e regularizar as escadas</li>
+        <li>Instalar fitas antiderrapantes</li>
+        <li>Construção de rampas com corrimão</li>
+        <li>Adaptação dos banheiros</li>
+        <li>Substituição de algumas escadas por rampas</li>
+        <li>Troca do sistema da porta de saída</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Circuito da Porta Automática</h2>
+
+      <p>
+        O sistema é ativado quando o alarme de incêndio dispara.
+        A porta se destranca automaticamente e fecha após o sensor
+        não detectar presença.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Circuito de Alarme de Incêndio</h2>
+
+      <p>
+        O sensor de fumaça e temperatura envia informações para o Arduino,
+        que processa os dados e ativa LEDs e buzzer para emitir alertas visuais e sonoros.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Análise Orçamentária</h2>
+
+      <ul>
+        <li>Alarme de incêndio: R$331,67</li>
+        <li>Automatizadores do portão: R$1990</li>
+        <li>Total do projeto: R$4557,92</li>
+        <li>Tempo estimado: 4 a 5 meses</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Fotos da Apresentação</h2>
+
+      <div class="galeria">
+        <img src="F345971A-76B8-4E3B-B38F-59BD414FAEFA.jpeg" alt="Apresentação 1">
+
+        <img src="E59A2F1D-3C89-401C-83B7-E642ACAFB9E8.jpeg" alt="Apresentação 2">
+
+        <img src="9FD62C5E-6446-475D-AF93-D08F37F3D5C5.jpeg" alt="Apresentação 3">
+
+        <img src="8F7DAF7C-C959-446D-9DF6-D610175A7497.jpeg" alt="Apresentação 4">
+
+        <img src="32E6D8B2-1930-49BD-9C7F-0CB04C6A3755.jpeg" alt="Apresentação 5">
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>Projeto Escolar • Acessibilidade e Inclusão • 2026</p>
+  </footer>
+
+</body>
+</html>
